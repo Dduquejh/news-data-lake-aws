@@ -66,7 +66,7 @@ variable "ami_ssm_parameter" {
 variable "repo_url" {
   description = "URL HTTPS del repositorio a clonar en la instancia"
   type        = string
-  default     = "https://github.com/Dduquejh/Taller-DataLake-DE-20262.git"
+  default     = "https://github.com/Dduquejh/news-data-lake-aws.git"
 }
 
 variable "repo_branch" {
